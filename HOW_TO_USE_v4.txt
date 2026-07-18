@@ -1,0 +1,49 @@
+====================================
+ CATTLE PHOTO RENAMER v4
+ MANUAL MODE — No internet needed!
+====================================
+
+BEFORE YOU START (one time only):
+----------------------------------
+Open Command Prompt and run:
+   pip install pillow requests
+
+RUNNING THE APP:
+----------------
+Open Command Prompt and type:
+   python Desktop\cattle_renamer_v4.py
+
+HOW TO USE:
+-----------
+1. Browse to your cow photos folder
+2. Browse to your output folder
+3. Set number of kraals (1 for test)
+4. Click START
+
+The app shows each photo one by one:
+
+ORANGE label = EAR PHOTO
+→ Look at the ear tag in the photo
+→ Type the number you see
+→ Press Enter or click Next
+
+BLUE label = BODY PHOTO
+→ This is the matching body shot
+→ Just press Enter or Next to confirm
+
+Repeat for all 50 photos.
+When done, click "Save & Finish"
+
+RESULTS:
+--------
+Kraal_1/
+   1042_ear.jpeg
+   1042_body.jpeg
+   ...
+
+NOTES:
+------
+• Click SKIP if a photo is unclear
+• No internet needed — works offline
+• Original photos never deleted
+====================================
